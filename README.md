@@ -67,7 +67,7 @@ On first use, the session helper may request consent to download and compile an 
 
 ## Releases and integrity
 
-**[Latest release and changelog](https://github.com/MrShadow79/XCOMWOTC-REMOTE-COMMAND/releases/latest)**
+**[Latest published companion release](https://github.com/MrShadow79/XCOMWOTC-REMOTE-COMMAND/releases/latest)** · **[Full v1.0.0 release notes](docs/RELEASE_NOTES_v1.0.0.md)**
 
 For the v1.0.0 companion asset `XCOM2_Remote_Command_Companion_v1.0.0_RC.zip`, GitHub reports this SHA-256:
 
