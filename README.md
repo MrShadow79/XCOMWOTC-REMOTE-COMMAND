@@ -18,6 +18,20 @@ This is **not** traditional multiplayer: players do not have separate synchroniz
 
 The Workshop page is the central home for the mod. Its **Installation & Setup Guide** discussion contains more detailed setup and troubleshooting.
 
+## Source code and licensing
+
+The companion PowerShell source, WOTC UnrealScript source, ModBuddy project files, and third-party licensing notices are published in the **[source directory](src/)** for inspection and maintenance:
+
+- [Windows companion PowerShell and launch scripts](src/WindowsCompanion/)
+- [War of the Chosen UnrealScript classes](src/RemoteCommandWOTC/Src/RemoteCommandWOTC/Classes/)
+- [WOTC ModBuddy project and configuration](src/RemoteCommandWOTC/)
+- [Source layout and development notes](src/README.md)
+- **[Copyright, licenses, and third-party attribution](SOURCE_LICENSE_NOTICES.md)**
+
+The upstream **RemotePlayForge helper** has an MIT license; its complete notice is preserved in the source tree. **The original Remote Command project code is source-available but does not yet have an explicitly granted reuse license.** Do not assume the upstream MIT notice licenses the whole project.
+
+The source directory is for review and development. For the *complete runnable companion*, use the [GitHub Release ZIP](https://github.com/MrShadow79/XCOMWOTC-REMOTE-COMMAND/releases/latest); for the compiled WOTC mod, use [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3847526488).
+
 ## Features
 
 - Create and share Steam Remote Play invitations; manage guest mouse, keyboard, and supported controller permissions.

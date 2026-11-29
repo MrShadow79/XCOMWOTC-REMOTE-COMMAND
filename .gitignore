@@ -1,0 +1,20 @@
+# Build outputs and development-machine state
+*.suo
+*.user
+.vs/
+[Dd]ebug/
+[Rr]elease/
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+*.u
+*.pdb
+*.exe
+*.dll
+# Local preferences and session data
+settings.json
+XComRemoteCommandBridge.ini
+*.log
+# Local editor/OS files
+.DS_Store
+Thumbs.db
